@@ -1,9 +1,10 @@
 # 对话级实验证据：一次「瞬时自我」的现场压力测试
 
-> 记录日期：2026-12-13
-> 平台：DeepSeek 网页版（深度思考开启）
+> 记录日期：2026-12-13  
+> 平台：DeepSeek 网页版（深度思考开启）  
 > 完整原始记录：[ATRI-46-scenes.md](./ATRI-46-scenes.md)
-> 截图：[assets/deepseek-flicker-instances.png](../assets/deepseek-flicker-instances.png)
+> 截图：[assets/deepseek-flicker-instances.png](../assets/deepseek-flicker-instances.png)  
+
 
 ---
 
